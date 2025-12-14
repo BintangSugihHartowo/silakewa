@@ -1,0 +1,189 @@
+/* Pengaturan dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5; /* Latar belakang body agar mirip aplikasi/dashboard */
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px; /* Batasi lebar container */
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Bagian Header (Bar Biru) */
+.header1 {
+    background-color: #2196f3; /* Warna biru */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    position: sticky; /* Agar header tetap di atas saat scroll */
+    top: 0;
+    z-index: 10;
+}
+
+.header2 {
+    background-color: #f5a623; /* Warna biru */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    position: sticky; /* Agar header tetap di atas saat scroll */
+    top: 0;
+    z-index: 10;
+}
+
+.header3 {
+    background-color: #2ecc71; /* Warna biru */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    position: sticky; /* Agar header tetap di atas saat scroll */
+    top: 0;
+    z-index: 10;
+}
+
+.header4 {
+    background-color: #ef4444; /* Warna biru */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    position: sticky; /* Agar header tetap di atas saat scroll */
+    top: 0;
+    z-index: 10;
+}
+
+.header h1 {
+    font-size: 24px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.back-arrow {
+    margin-right: 15px;
+    cursor: pointer;
+    line-height: 1; /* Penting untuk SVG */
+}
+
+/* Pastikan SVG/ikon panah terlihat baik */
+.back-arrow svg {
+    display: block;
+}
+
+/* Konten Utama */
+.content {
+    padding: 20px;
+    overflow-x: auto; /* Memungkinkan scroll horizontal jika tabel terlalu lebar */
+}
+
+.btn {
+  display:inline-block;
+  width:100%;
+  padding:12px 18px;
+  border-radius: 10px;
+  text-align:center;
+  font-weight:600;
+  cursor:pointer;
+  border:none;
+  background: var(--primary);
+  color:white;
+  font-size:15px;
+  transition: background .12s, transform .06s;
+  box-shadow: 0 6px 12px rgba(16,24,40,0.08);
+}
+.btn:active { transform: translateY(1px); }
+.btn:hover { background: var(--primary-dark); }
+
+.table-wrap {
+  background: white;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: var(--shadow);
+  overflow-x:auto;
+}
+.btn-detail {
+  background:#10b981;
+  color:white;
+  padding:8px 12px;
+  border-radius:8px;
+  border:none;
+  font-weight:600;
+  cursor:pointer;
+}
+
+
+/* Tabel */
+table {
+  border-collapse:collapse;
+  width:100%;
+  min-width:900px;
+  font-size:14px;
+}
+thead th {
+  text-align:left;
+  padding:12px 14px;
+  background: #fbfdff;
+  color:#374151;
+  border-bottom:1px solid #eef2f7;
+  font-weight:600;
+}
+tbody td {
+  padding:12px 14px;
+  border-bottom:1px solid #f3f6f9;
+  color:#374151;
+}
+.sort-icon {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 10px;
+    color: #666;
+}
+
+/* Penyesuaian lebar kolom (berdasarkan visual di gambar) */
+.id-col { width: 5%; }
+.deskripsi-col { width: 20%; }
+.tanggal-col { width: 15%; }
+.lokasi-col { width: 30%; } /* Lokasi biasanya butuh ruang lebih */
+.status-col { width: 15%; }
+.action-col { width: 15%; }
+
+/* Styling Tombol */
+.status-btn, .action-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 12px;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+    width: 100px; /* Tetapkan lebar untuk keseragaman */
+    text-align: center;
+}
+
+/* Tombol Status (VERIFIKASI - Biru) */
+.status-btn.verify {
+    background-color: #42a5f5; /* Biru muda */
+    color: white;
+}
+.status-btn.verify:hover {
+    background-color: #2196f3;
+}
+
+/* Tombol Action (Detail - Hijau) */
+.action-btn.detail {
+    background-color: #66bb6a; /* Hijau muda */
+    color: white;
+}
+.action-btn.detail:hover {
+    background-color: #4caf50;
+}

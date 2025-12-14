@@ -1,0 +1,123 @@
+/* Pengaturan dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5; /* Latar belakang body */
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px; /* Batasi lebar container */
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Bagian Header (Bar Hijau) */
+.header {
+    background-color: #4CAF50; /* Warna hijau */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header h1 {
+    font-size: 24px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.back-arrow {
+    margin-right: 15px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* Pastikan SVG/ikon panah terlihat baik */
+.back-arrow svg {
+    display: block;
+}
+
+/* Konten Utama */
+.content {
+    padding: 20px;
+}
+
+.detail-container {
+    display: flex;
+    gap: 20px; /* Jarak antara gambar dan informasi */
+    flex-wrap: wrap; /* Memungkinkan wrap pada layar kecil */
+}
+
+/* Bagian Gambar */
+.image-section {
+    flex: 1 1 350px; /* Fleksibel, lebar dasar 350px */
+}
+
+.complaint-image {
+    width: 100%;
+    height: auto;
+    max-height: 400px; /* Batasi tinggi gambar */
+    object-fit: cover;
+    border-radius: 8px; /* Sudut membulat pada gambar */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Bagian Informasi */
+.info-section {
+    flex: 2 1 400px; /* Fleksibel, lebar dasar 400px */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-group {
+    width: 100%;
+}
+
+.info-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+}
+
+.info-field {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    resize: none; /* Mencegah user mengubah ukuran textarea */
+    min-height: 100px; /* Tinggi minimum yang cukup untuk deskripsi */
+    background-color: #f9f9f9; /* Latar belakang abu-abu muda untuk field yang readonly */
+    box-sizing: border-box; /* Pastikan padding termasuk dalam lebar */
+}
+
+/* Penyesuaian untuk field Lokasi yang mungkin lebih pendek */
+#lokasi {
+    min-height: 50px;
+}
+
+
+/* Media Queries untuk Responsivitas (Tampilan Mobile) */
+@media (max-width: 768px) {
+    .detail-container {
+        flex-direction: column; /* Tumpuk gambar di atas informasi */
+    }
+
+    .image-section, .info-section {
+        flex: 1 1 100%; /* Ambil lebar penuh */
+    }
+
+    .complaint-image {
+        max-height: 300px; /* Kurangi tinggi maksimum gambar di mobile */
+    }
+}

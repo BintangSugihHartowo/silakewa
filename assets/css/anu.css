@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: #0A73EB;
+    padding: 15px 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.profile-icon img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    background: url('img/bg.jpg');
+    background-size: cover;
+    height: 250px;
+    color: white;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+/* STAT BOX */
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: -40px;
+}
+
+.stat-box {
+    width: 200px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.blue { background: #1E90FF; }
+.orange { background: #FF9800; }
+.green { background: #42C253; }
+
+.stat-box h2 {
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+/* TABLE DATA */
+.table-wrapper {
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+table th {
+    background: #f4f4f4;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.status {
+    background: #1E90FF;
+    padding: 5px 10px;
+    color: white;
+    border-radius: 5px;
+}
+
+.detail-btn {
+    background: #42C253;
+    border: none;
+    padding: 6px 12px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.more-link {
+    display: block;
+    margin-top: 15px;
+    color: #1E90FF;
+}
+
+/* BUTTON LAPOR */
+.lapor-container {
+    text-align: center;
+    margin: 30px;
+}
+
+.lapor-btn {
+    background: #1E90FF;
+    color: white;
+    padding: 12px 40px;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}

@@ -1,0 +1,190 @@
+/* --- 1. CONFIG DASAR --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-green: #006633; /* Hijau UIN */
+    --dark-green: #004d26;    /* Hijau Tombol */
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--primary-green);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--white);
+}
+
+/* --- 2. WRAPPER UTAMA (KOTAK TENGAH) --- */
+.auth-container {
+    width: 100%;
+    max-width: 380px; /* Lebar ideal untuk HP/Login form */
+    padding: 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Logo UIN & Judul */
+.logo-uin {
+    width: 90px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+.sub-title {
+    font-size: 12px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* --- 3. FORM INPUT (BULAT/PILL) --- */
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 12px;
+    margin-left: 15px;
+    margin-bottom: 5px;
+    display: block;
+    font-weight: 500;
+}
+
+/* Wrapper khusus Password agar Ikon Mata bisa masuk */
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 50px; /* Membuat input jadi lonjong */
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Bayangan halus */
+    box-sizing: border-box; /* Agar padding tidak merusak lebar */
+}
+
+/* Posisi Ikon Mata (Show Password) */
+.password-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%); /* Trik agar pas di tengah vertikal */
+    color: #888;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 10;
+}
+
+/* --- 4. LINK LUPA PASSWORD --- */
+.lupa-pass {
+    text-align: right; /* Rata kanan sesuai desain */
+    margin-bottom: 20px;
+    padding-right: 10px;
+}
+
+.lupa-pass a {
+    color: var(--white);
+    font-size: 11px;
+    text-decoration: none;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+.lupa-pass a:hover {
+    text-decoration: underline;
+    opacity: 1;
+}
+
+/* --- 5. TOMBOL MASUK --- */
+.btn-masuk {
+    width: 100%;
+    padding: 12px;
+    border-radius: 50px;
+    border: 2px solid var(--dark-green);
+    background-color: var(--dark-green);
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.btn-masuk:hover {
+    background-color: #003319;
+    transform: scale(1.02); /* Efek membesar dikit saat hover */
+}
+
+/* --- 6. PEMISAH "ATAU" --- */
+.separator {
+    text-align: center;
+    margin: 20px 0 15px 0;
+    position: relative;
+}
+
+.separator span {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 300;
+    background-color: var(--primary-green); /* Supaya garis ketutup teks */
+    padding: 0 10px;
+}
+
+/* --- 7. TOMBOL GOOGLE (BULAT DI BAWAH) --- */
+.google-login {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.google-icon {
+    width: 45px;        /* Lebar gambar */
+    height: 45px;       /* Tinggi gambar */
+    border-radius: 50%; /* Membuat lingkaran sempurna */
+    object-fit: cover;  /* Agar gambar tidak gepeng */
+    background-color: white; /* Latar belakang putih */
+    padding: 8px;       /* Jarak putih di pinggir */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.2s;
+    box-sizing: border-box;
+}
+
+.google-icon:hover {
+    transform: scale(1.1);
+}
+
+.text-google {
+    margin-top: 8px;
+    font-size: 10px;
+    color: rgba(255,255,255,0.7);
+}
+
+/* --- 8. LINK DAFTAR DI BAWAH --- */
+.link-bawah {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.link-bawah a {
+    color: #ffd700; /* Kuning Emas */
+    font-weight: bold;
+    text-decoration: none;
+}

@@ -1,0 +1,330 @@
+/* ==================================== */
+/* GLOBAL STYLES */
+/* ==================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f7; /* Latar belakang abu-abu muda/biru langit */
+    line-height: 1.6;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    color: #1a426f; /* Biru gelap untuk judul */
+}
+
+/* ==================================== */
+/* HEADER STYLES */
+/* ==================================== */
+.header-blue {
+    background-color: #3f51b5; /* Biru Indigo/Deep Blue */
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Shadow minimalis */
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile-menu {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.profile-toggle {
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.profile-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.profile-icon {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: #ff9800; /* Orange */
+    color: white;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.profile-name {
+    font-weight: 500;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: #e8eaf6; /* Biru muda saat hover */
+}
+
+.dropdown-content .separator {
+    height: 1px;
+    background-color: #f1f1f1;
+    margin: 5px 0;
+}
+
+.dropdown-content .logout-link {
+    color: #e53935; /* Merah untuk Logout */
+}
+
+.dropdown-content .logout-link:hover {
+    background-color: #ffebee; /* Merah muda saat hover */
+    color: #e53935;
+}
+
+.profile-menu:hover .dropdown-content {
+    display: block;
+}
+
+/* ==================================== */
+/* STATS CARD STYLES */
+/* ==================================== */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.stat-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.stat {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.stat:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.icon {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%; /* Icon berbentuk lingkaran */
+    color: white;
+}
+
+.label {
+    font-size: 14px;
+    color: #78909c;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.value {
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+/* Warna untuk Stats Card */
+.stat-blue .icon { background-color: #2196f3; }
+.stat-blue .value { color: #2196f3; }
+
+.stat-yellow .icon { background-color: #ffc107; }
+.stat-yellow .value { color: #ff9800; }
+
+.stat-green .icon { background-color: #4caf50; }
+.stat-green .value { color: #4caf50; }
+
+.stat-red .icon { background-color: #f44336; }
+.stat-red .value { color: #f44336; }
+
+/* ==================================== */
+/* TABLE STYLES */
+/* ==================================== */
+.table-wrap {
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    background-color: #e3f2fd; /* Header tabel biru sangat muda */
+    color: #3f51b5;
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 2px solid #bbdefb;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9; /* Warna belang-belang */
+}
+
+tbody tr:hover {
+    background-color: #e3f2fd; /* Hover warna biru sangat muda */
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #444;
+}
+
+.btn-detail {
+    background-color: #00bcd4; /* Cyan */
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: background-color 0.3s;
+}
+
+.btn-detail:hover {
+    background-color: #0097a7;
+}
+
+/* Status Badges */
+.status-baru { background-color: #2196f3; } /* Biru */
+.status-proses { background-color: #ff9800; } /* Orange */
+.status-selesai { background-color: #4caf50; } /* Hijau */
+.status-ditolak { background-color: #f44336; } /* Merah */
+
+.status-baru, .status-proses, .status-selesai, .status-ditolak {
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px; /* Lebih rounded */
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+/* Table Action Row */
+.table-action-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.readmore {
+    color: #3f51b5;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.readmore:hover {
+    color: #1a426f;
+}
+
+.btn-lapor {
+    background-color: #009688; /* Teal untuk tombol aksi */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-lapor:hover {
+    background-color: #00796b;
+}
+
+/* ==================================== */
+/* FOOTER STYLES */
+/* ==================================== */
+.footer-blue {
+    background-color: #263238; /* Biru gelap/Greyish Blue untuk Footer */
+    color: white;
+    padding: 40px 0 20px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.footer h4 {
+    color: #80cbc4; /* Mint/Teal muda cerah untuk judul footer */
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+.footer ul {
+    padding: 0; 
+    list-style: none;
+}
+.footer ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer ul li a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer ul li a:hover {
+    color: #80cbc4;
+}
+
+.footer-blue p {
+    margin: 0;
+    font-size: 14px;
+}
